@@ -1,0 +1,10 @@
+
+/* BlogHub dark mode overrides */
+[data-theme="dark"]{
+ --paper:#0d1420;--card:#141d2c;--ink:#eef2f7;--muted:#a7b0bd;--line:#293548;--soft:#243329
+}
+[data-theme="dark"] .navbar{background:rgba(13,20,32,.94)}
+[data-theme="dark"] .nav-links a{color:#c3cad5}
+[data-theme="dark"] .tag{color:#b8d0bf}
+[data-theme="dark"] .btn-primary{background:#eef2f7;color:#0d1420;border-color:#eef2f7}
+[data-theme="dark"] .btn-outline{border-color:#566276}

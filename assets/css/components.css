@@ -1,0 +1,5 @@
+
+/* BlogHub component-specific styling */
+.card{transition:box-shadow .2s ease,transform .2s ease}
+.card:hover{box-shadow:0 14px 38px rgba(23,35,59,.08)}
+.btn:focus-visible,.icon-btn:focus-visible,.menu-btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid rgba(216,93,66,.35);outline-offset:2px}
